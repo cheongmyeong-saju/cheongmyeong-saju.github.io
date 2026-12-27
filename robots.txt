@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cheongmyeong-saju.github.io/sitemap.xml

@@ -12,7 +12,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="청명도사 만세력 조회기">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:url" content="https://cheongmyeong-saju.github.io/">
+<link rel="canonical" href="https://cheongmyeong-saju.github.io/">
+<link rel="alternate" hreflang="ko" href="https://cheongmyeong-saju.github.io/">
+<link rel="alternate" hreflang="ja" href="https://cheongmyeong-saju.github.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://cheongmyeong-saju.github.io/">
 <meta property="og:image" content="https://cheongmyeong-saju.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -81,7 +86,14 @@ h1,h2,h3,p,dl,dd,dt{ margin:0; }
 @media (min-width:980px){ .page{ padding:44px 24px 24px; } }
 
 /* ── 머리말 ── */
-.hero{ padding:6px 4px 18px; margin-bottom:16px; border-bottom:1px solid var(--gold-line-soft); }
+.hero{ position:relative; padding:6px 4px 18px; margin-bottom:16px; border-bottom:1px solid var(--gold-line-soft); }
+.lang-link{
+  position:absolute; top:4px; right:2px; display:inline-flex; align-items:center; min-height:34px; padding:0 13px;
+  border-radius:999px; border:1px solid var(--gold-line); background:rgba(11,17,31,.55);
+  color:var(--gold-bright); font-size:12.5px; font-weight:600; letter-spacing:.02em; text-decoration:none;
+  transition:border-color .15s ease-out, transform .12s ease-out;
+}
+.lang-link:active{ transform:scale(.96); }
 @media (min-width:980px){ .hero{ display:flex; align-items:flex-end; justify-content:space-between; gap:28px; padding-bottom:22px; margin-bottom:22px; } }
 .seal-badge{
   display:inline-block; background:var(--red); color:#FCEFE1;
@@ -325,6 +337,7 @@ h1,h2,h3,p,dl,dd,dt{ margin:0; }
   <header class="hero">
     <div>
       <span class="seal-badge">청명도사</span>
+      <a class="lang-link" href="/ja/" hreflang="ja" lang="ja" aria-label="日本語版（일본어판）">日本語</a>
       <h1 class="hero-title">내 사주 · <em>만세력 조회</em></h1>
       <p class="hero-sub">생년월일을 고르면 <b>사주 네 기둥</b>과 <b>오행(五行)</b>, <b>신살(神煞)·귀인(貴人)</b>, 그리고 <b>2027 정미년(丁未年)</b> 흐름까지 바로 풀어드려요.</p>
     </div>
