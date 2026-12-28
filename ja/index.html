@@ -345,7 +345,7 @@ h1,h2,h3,p,dl,dd,dt{ margin:0; }
 .oshi-notes p + p{ margin-top:2px; }
 @media (max-width:420px){ .oshi-me-note{ margin-left:0; flex-basis:100%; } }
 
-/* ── 誘導 CTA（BOOTH 準備中プレースホルダー） ── */
+/* ── 誘導 CTA（BOOTH 公開中） ── */
 .cta-card{
   border:1px solid rgba(227,193,122,.62); overflow:hidden;
   background:
@@ -364,6 +364,24 @@ h1,h2,h3,p,dl,dd,dt{ margin:0; }
 .cta-soon .soon-badge{ flex:none; padding:5px 10px; border-radius:9px; background:rgba(227,193,122,.92); color:#1C1407; font-size:12px; font-weight:800; white-space:nowrap; }
 .cta-list{ margin:12px 0 0; padding-left:1.2em; font-size:13px; line-height:1.85; color:#CBC6B8; }
 .cta-meta{ margin-top:10px; font-size:12px; line-height:1.6; color:var(--quiet); }
+.cta-links{ display:flex; flex-direction:column; gap:9px; margin-top:14px; }
+.cta-btn{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  min-height:52px; padding:12px 14px; border-radius:14px;
+  border:1px solid rgba(227,193,122,.62); background:rgba(227,193,122,.1);
+  color:#FBF4E2; text-decoration:none; font-weight:700; font-size:14px; line-height:1.45;
+  transition:transform .12s ease-out;
+}
+.cta-btn:active{ transform:scale(.98); }
+.cta-btn small{ display:block; margin-top:1px; font-weight:600; font-size:11.5px; color:#CBC6B8; }
+.cta-btn .go{ flex:none; padding:5px 9px; border-radius:9px; background:rgba(227,193,122,.92); color:#1C1407; font-size:12.5px; font-weight:800; white-space:nowrap; }
+.cta-btn-main{ min-height:60px; border-color:transparent; background:linear-gradient(180deg,#F5DC9E 0%,#E3C17A 60%,#D2AC60 100%); color:#1C1407; font-size:15px; }
+.cta-btn-main small{ color:#5A4415; }
+.cta-btn-main .go{ background:rgba(28,20,7,.12); }
+.cta-sub{ margin-top:16px; font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--gold); }
+.cta-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:8px; margin-top:9px; }
+.cta-grid .cta-btn{ min-height:44px; padding:9px 11px; font-size:13px; }
+.cta-shoplink{ display:inline-block; margin-top:12px; font-size:13px; font-weight:700; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(227,193,122,.5); }
 
 /* ── 下部固定バー（モバイル） ── */
 .sticky-wrap{
@@ -615,21 +633,47 @@ h1,h2,h3,p,dl,dd,dt{ margin:0; }
         </details>
       </section>
 
-      <!-- 有料鑑定書（BOOTH 準備中プレースホルダー） -->
+      <!-- 有料鑑定書（BOOTH 公開中） -->
       <section class="card cta-card" id="ctaCard" aria-labelledby="ctaTitle">
         <p class="cta-kicker">晴明導師（チョンミョンドサ）・有料鑑定書</p>
         <h2 class="cta-title" id="ctaTitle">もっと深く知りたい方へ<br>詳細PDF鑑定書・K-POP推し命式レポート</h2>
-        <p class="cta-desc">命式をたっぷり読み解く「詳細PDF鑑定書」と、推しとの相性を深掘りする「K-POP推し命式レポート」を、BOOTHにて公開準備中です。</p>
-        <div class="cta-soon" aria-disabled="true">
-          <span>詳細PDF鑑定書・K-POP推し命式レポート</span>
-          <span class="soon-badge">BOOTHにて公開準備中</span>
+        <p class="cta-desc">命式をたっぷり読み解く「詳細PDF鑑定書」と、推しとの相性を深掘りする「K-POP推し命式レポート」を、BOOTHにて公開中です。すべてダウンロード販売（PDF）ですので、お支払い後すぐにお読みいただけます。</p>
+
+        <div class="cta-links">
+          <a class="cta-btn cta-btn-main" href="https://ppittul.booth.pm/items/9550066" target="_blank" rel="noopener">
+            <span>【個別鑑定】推しとの四柱推命 相性＆好かれるコツ<small>1:1 オーダーメイドPDFレポート</small></span>
+            <span class="go">800円 →</span>
+          </a>
         </div>
+
+        <p class="cta-sub">BOOTHショップ「晴明導師」で購入できるPDF鑑定書</p>
+        <div class="cta-links">
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9550006" target="_blank" rel="noopener">
+            <span>BTS 3人 合本（ジミン・ジョングク・ヴィ）<small>全38ページ・A4 PDF</small></span>
+            <span class="go">500円 →</span>
+          </a>
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9550029" target="_blank" rel="noopener">
+            <span>ATEEZ 2人 合本（サン・ウヨン）<small>全27ページ・A4 PDF</small></span>
+            <span class="go">350円 →</span>
+          </a>
+        </div>
+
+        <div class="cta-grid">
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9549846" target="_blank" rel="noopener"><span>BTS ジミン</span><span class="go">200円 →</span></a>
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9549892" target="_blank" rel="noopener"><span>BTS ジョングク</span><span class="go">200円 →</span></a>
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9549932" target="_blank" rel="noopener"><span>BTS ヴィ</span><span class="go">200円 →</span></a>
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9549949" target="_blank" rel="noopener"><span>ATEEZ サン</span><span class="go">200円 →</span></a>
+          <a class="cta-btn" href="https://ppittul.booth.pm/items/9549980" target="_blank" rel="noopener"><span>ATEEZ ウヨン</span><span class="go">200円 →</span></a>
+        </div>
+
+        <a class="cta-shoplink" href="https://ppittul.booth.pm/" target="_blank" rel="noopener">BOOTHショップ「晴明導師（チョンミョンドサ）」をすべて見る →</a>
+
         <ul class="cta-list">
           <li>命式（四柱）と十神（じっしん）・五行（ごぎょう）・神殺（しんさつ）の詳しい読み解き</li>
           <li>2027年 丁未年（ていびねん）の月ごとの運気</li>
           <li>推しとの相性をさらに深く：日干・日支・五行の総合鑑定</li>
         </ul>
-        <p class="cta-meta">※公開まで今しばらくお待ちください。販売ページへのリンクは公開時にこのページでお知らせします。</p>
+        <p class="cta-meta">※ すべてデジタル商品（PDF）です。実在の人物の顔写真・肖像は使用していません。占い・エンターテインメントとしてお楽しみください。</p>
       </section>
 
     </div>
